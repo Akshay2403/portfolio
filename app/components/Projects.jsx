@@ -16,28 +16,28 @@ import "swiper/css/pagination";
 const slides = [
   {
     id: 1,
-    image: "/images/ai-description.PNG",
+    image: "/images/ai-description.png",
     title: "AI-Powered Job Description",
     description:
       "OpenRouter API auto-generates professional job descriptions from a job title, reducing manual effort.",
   },
   {
     id: 2,
-    image: "/images/newjob.PNG",
+    image: "/images/newjob.png",
     title: "Real-Time Data Sync",
     description:
       "Firebase `onSnapshot` instantly updates job listings without page refresh.",
   },
   {
     id: 3,
-    image: "/images/crud.PNG",
+    image: "/images/crud.png",
     title: "Full CRUD + Application Management",
     description:
       "Recruiters can create, edit, delete jobs and track applicants in one dashboard.",
   },
   {
     id: 4,
-    image: "/images/profile.PNG",
+    image: "/images/profile.png",
     title: "User Profile & Job Stats",
     description:
       "View your profile, total posted jobs, and connected LinkedIn link.",
