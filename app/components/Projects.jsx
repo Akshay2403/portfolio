@@ -113,7 +113,7 @@ export default function Projects() {
 
         <div className="flex flex-wrap justify-center gap-4 mb-20">
           <a
-            href="https://career-architect-ah20csycz-akshay2403s-projects.vercel.app/"
+            href="https://career-architect-rho.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-6 py-3 rounded-full flex items-center gap-2 hover:shadow-lg transition"
